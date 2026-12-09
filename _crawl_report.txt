@@ -1,0 +1,23 @@
+Website: https://thethaitalay.com
+Pages attempted: 5
+Pages successful: 5
+Pages saved with warnings: 0
+Pages failed: 0
+Pages remaining: 0
+Assets saved: 76
+Asset errors: 0
+
+SUCCESSFUL PAGES:
+http://www.thethaitalay.com/
+http://www.thethaitalay.com/contact.html
+http://www.thethaitalay.com/index.html
+http://www.thethaitalay.com/menu.html
+https://thethaitalay.com
+
+PAGES SAVED WITH WARNINGS:
+
+FAILED PAGES:
+
+UNVISITED PAGES:
+
+ASSET ERRORS:
